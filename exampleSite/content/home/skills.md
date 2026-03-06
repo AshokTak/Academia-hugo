@@ -6,7 +6,7 @@ active = true  # Activate this widget? true/false
 weight = 30  # Order that this section will appear.
 
 title = "Skills"
-subtitle = "I AM REALLY GOOD AT THE FOLLOWING TECHNICAL SKILLS"
+subtitle = "Core technologies and platform strengths"
 
 # Showcase personal skills or business features.
 # 
@@ -15,27 +15,39 @@ subtitle = "I AM REALLY GOOD AT THE FOLLOWING TECHNICAL SKILLS"
 # For available icons, see: https://sourcethemes.com/academic/docs/widgets/#icons
 
 [[feature]]
-  icon = "chart-line"
-  icon_pack = "fas"
-  name = "Analysis"
-  parcent = "90%"
-  
-[[feature]]
-  icon = "user-secret"
-  icon_pack = "fas"
-  name = "Leadership"
-  parcent = "80%"  
-  
-[[feature]]
-  icon = "camera-retro"
-  icon_pack = "fas"
-  name = "Photography"
-  parcent = "70%"
-  
-[[feature]]
-  icon = "searchengin"
+  icon = "python"
   icon_pack = "fab"
-  name = "Research"
+  name = "Python"
   parcent = "95%"
+  
+[[feature]]
+  icon = "database"
+  icon_pack = "fas"
+  name = "SQL & Data Modeling"
+  parcent = "92%"
+  
+[[feature]]
+  icon = "server"
+  icon_pack = "fas"
+  name = "Apache Spark"
+  parcent = "90%"  
+  
+[[feature]]
+  icon = "stream"
+  icon_pack = "fas"
+  name = "Apache Kafka"
+  parcent = "88%"
+  
+[[feature]]
+  icon = "cloud"
+  icon_pack = "fas"
+  name = "Google Cloud"
+  parcent = "87%"
+
+[[feature]]
+  icon = "cubes"
+  icon_pack = "fas"
+  name = "Databricks"
+  parcent = "90%"
 
 +++

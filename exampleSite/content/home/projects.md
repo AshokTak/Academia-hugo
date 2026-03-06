@@ -6,7 +6,7 @@ active = true  # Activate this widget? true/false
 weight = 65  # Order that this section will appear.
 
 title = "Projects"
-subtitle = "ALL THINGS ARE DIFFICULT BEFORE THEY ARE EASY"
+subtitle = "Selected data engineering and AI implementations"
 
 [content]
   # Page type to display. E.g. project.
@@ -26,20 +26,16 @@ subtitle = "ALL THINGS ARE DIFFICULT BEFORE THEY ARE EASY"
     tag = "*"
   
   [[content.filter_button]]
-    name = "Deep Learning"
-    tag = "Deep Learning"
+    name = "Data Engineering"
+    tag = "Data Engineering"
   
   [[content.filter_button]]
-    name = "Other"
-    tag = "Demo"
+    name = "AI / ML"
+    tag = "AI/ML"
   
   [[content.filter_button]]
-    name = "Human"
-    tag = "human"
-  
-  [[content.filter_button]]
-    name = "Robotics"
-    tag = "robotics"
+    name = "Streaming"
+    tag = "Streaming"
 
 [design]
   # Choose how many columns the section has. Valid values: 1 or 2.

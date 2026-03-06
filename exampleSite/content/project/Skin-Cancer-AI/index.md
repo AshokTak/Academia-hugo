@@ -1,14 +1,22 @@
 ---
-title: Skin Cancer AI
-summary: Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam, eius.
+title: Demand Forecasting ML Pipeline
+summary: Delivered an end-to-end forecasting workflow for inventory and supply chain planning.
 tags:
-- human
-date: "2016-04-27T00:00:00Z"
+- AI/ML
+- Python
+- Databricks
+date: "2023-11-01T00:00:00Z"
 
 # Optional external URL for project (replaces project detail page).
-external_link: 
+external_link: ""
 
 image:
-  caption: Photo by Toa Heftiba on Unsplash
+  caption: Forecasting lifecycle from data prep to model serving
   focal_point: Smart
 ---
+
+Developed a production forecasting pipeline using Python and Spark ML, with automated retraining and model tracking.
+
+- Implemented feature engineering for seasonality, promotions, and demand shocks.
+- Added model monitoring to detect drift and forecast degradation.
+- Enabled planners with weekly forecast outputs and confidence intervals.

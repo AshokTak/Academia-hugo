@@ -1,48 +1,46 @@
 ---
 # Display name
-name: Michael Vahn
+name: Ashok Tak
 avatar_image: "user-full.png"
 # Username (this should match the folder name)
 authors:
 - admin
 # resume download button
 btn:
-- url : "https://sourcethemes.com/academic/docs/install/"
+- url : "#contact"
   label : "Download Resume"
 
 # Is this the primary user of the site?
 superuser: true
 
 # Role/position
-role: Professor of Artificial Intelligence
+role: Data / AI Engineer
 
 # Organizations/Affiliations
 organizations:
-- name: Stanford University
-  url: ""
+- name: Independent Consultant
+  url: "#"
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include distributed robotics, mobile computing and programmable matter.
+bio: Building reliable data platforms and applied AI solutions with Python, SQL, Spark, Kafka, Databricks, and Google Cloud.
 
 # Should the user's education and interests be displayed?
 display_education: false
 
 interests:
-- Artificial Intelligence
-- Computational Linguistics
-- Information Retrieval
+- Data Engineering
+- Machine Learning Systems
+- Stream Processing
+- Cloud Data Platforms
 
 education:
   courses:
-  - course: PhD in Artificial Intelligence
-    institution: Stanford University
-    year: 2012
-  - course: MEng in Artificial Intelligence
-    institution: Massachusetts Institute of Technology
-    year: 2009
-  - course: BSc in Artificial Intelligence
-    institution: Massachusetts Institute of Technology
-    year: 2008
+  - course: Databricks Certified Data Engineer
+    institution: Databricks
+    year: 2025
+  - course: Google Cloud Certified Professional Data Engineer
+    institution: Google Cloud
+    year: 2024
 
 # Social/academia Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/widgets/#icons
@@ -52,15 +50,12 @@ social:
 - icon: envelope
   icon_pack: fas
   link: '#contact'  # For a direct email link, use "mailto:test@example.org".
-- icon: twitter
+- icon: linkedin
   icon_pack: fab
-  link: https://twitter.com/GeorgeCushen
-- icon: google-scholar
-  icon_pack: ai
-  link: https://scholar.google.co.uk/citations?user=sIwtMXoAAAAJ
+  link: https://www.linkedin.com
 - icon: github
   icon_pack: fab
-  link: https://github.com/gcushen
+  link: https://github.com
 # Link to a PDF of your resume/CV from the About widget.
 # To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.  
 # - icon: cv
@@ -77,8 +72,6 @@ user_groups:
 - Visitors
 ---
 
-Nelson Bighetti is a professor of artificial intelligence at the Stanford AI Lab. His research interests include distributed robotics, mobile computing and programmable matter. He leads the Robotic Neurobiology group, which develops self-reconfiguring robots, systems of self-organizing robots, and mobile sensor networks.
+Ashok Tak is a Data / AI Engineer focused on solving business problems with modern data architecture and production-ready machine learning systems. He designs and implements end-to-end pipelines from ingestion to analytics and model serving, with a strong emphasis on scalability, observability, and maintainability.
 
-![reviews](../../img/certifacates.jpg)
-
-It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum. The point of using Lorem Ipsum. distracted by the readable content of a page.
+He works across batch and streaming workloads using Python, SQL, Spark, Kafka, Databricks, and Google Cloud to turn raw data into trusted, actionable insights.
